@@ -23,11 +23,11 @@ without one.
 Fortification programmes must decide which micronutrient to prioritise for a population
 (iron vs folic acid), because different anemia types need different fortificants. The tool
 types the anemia from a CBC, quantifies population burden with confidence intervals, flags
-uncertain cases for human review, and estimates programme cost and impact, so a manager
+uncertain cases for human review, and estimates programme cost and impact, so policy makers
 decides which fortificant to prioritise, and where, with evidence. A human signs off before
 any action.
 
-## Model selection (the headline)
+## Model selection 
 Seven classifiers were compared with 5-fold cross-validation. A single Decision Tree scored
 highest (0.98), which reveals the labels are near rule-separable. But it outputs a probability
 of 1.0 on every case, so it cannot support the confidence and human-review features. Random
